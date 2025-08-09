@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Guide App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 flex justify-center">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+.input-no-spinner::-webkit-outer-spin-button,
+.input-no-spinner::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+
+
+
+<div class="min-h-screen flex items-center justify-center p-4">
+  <div class="w-full max-w-3xl bg-gray-800 rounded-2xl shadow-lg p-6 text-white">
+    <div class="flex flex-col sm:flex-row gap-3 mb-6">
+      <input 
+        type="text" 
+        placeholder="Search for a movie..." 
+        class="inp flex-1 px-4 py-2 rounded-lg border border-gray-600 bg-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400"/>
+      <button class="btn px-5 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 rounded-lg font-semibold transition duration-300 cursor-pointer">
+        Search
+      </button>
+    </div>
+<div class="movieCOntainer hidden">
+    <div class="flex flex-col sm:flex-row gap-6">
+      <div class="flex-shrink-0 w-full sm:w-[200px]">
+        <img src="" alt="" class="rounded-lg shadow-lg w-full object-cover posterIMage">
+      </div>
+      <div class="flex flex-col justify-between">
+        <div>
+          <h2 class="text-2xl font-bold mb-2 nameOfMovie"></h2>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="text-yellow-400 text-lg starText"></span>
+          </div>
+          <p class="text-gray-400 mb-4 pgtext"></p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="px-3 py-1 bg-gray-700 rounded-full text-sm firstText"></span>
+<span class="px-3 py-1 bg-gray-700 rounded-full text-sm secondText"></span>
+<span class="px-3 py-1 bg-gray-700 rounded-full text-sm thirsddtext"></span>
+          </div>
+          <p class="text-gray-300 mb-4">
+            <span class="font-bold plotText"></span> 
+          </p>
+          <p class="text-gray-300">
+            <span class="font-bold castText"></span> 
+          </p>
+        </div>
+      </div>
+    </div>
+</div>
+<h1 class="res text-center"></h1>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
